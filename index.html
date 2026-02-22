@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ParkPulse | Next‑Gen Parking Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <header class="topbar glass">
+      <div class="brand">
+        <span class="logo-dot"></span>
+        <span>ParkPulse</span>
+      </div>
+      <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#insights">Insights</a>
+        <a href="#zones">Zones</a>
+      </nav>
+      <button class="pill-btn">Launch Control Center</button>
+    </header>
+
+    <main class="layout" id="dashboard">
+      <section class="hero glass">
+        <p class="eyebrow">Built for modern cities</p>
+        <h1>
+          A parking command center that feels
+          <span>futuristic, fast, and human.</span>
+        </h1>
+        <p class="lead">
+          Turn scattered parking operations into one powerful live dashboard with
+          elegant occupancy intelligence, smoother driver flow, and fewer manual
+          tasks.
+        </p>
+        <div class="hero-actions">
+          <button class="cta">Start Live Monitoring</button>
+          <button class="ghost">Preview Experience</button>
+        </div>
+      </section>
+
+      <section class="kpi-grid" id="insights">
+        <article class="card glass">
+          <h3>Live Occupancy</h3>
+          <strong>86%</strong>
+          <p>+12% optimized vs last week</p>
+        </article>
+        <article class="card glass">
+          <h3>Average Search Time</h3>
+          <strong>3m 12s</strong>
+          <p>↓ 29% after smart routing</p>
+        </article>
+        <article class="card glass">
+          <h3>Revenue Pulse</h3>
+          <strong>$42.8K</strong>
+          <p>Projected monthly +18% growth</p>
+        </article>
+        <article class="card glass">
+          <h3>EV Spots Active</h3>
+          <strong>41</strong>
+          <p>92% uptime across all hubs</p>
+        </article>
+      </section>
+
+      <section class="control-panel glass" id="zones">
+        <div class="panel-head">
+          <h2>Zone Performance Matrix</h2>
+          <span class="status">Realtime</span>
+        </div>
+        <div class="zones">
+          <div class="zone">
+            <h4>Central Plaza</h4>
+            <div class="meter"><span style="--fill: 93%"></span></div>
+            <p>Peak demand · dynamic pricing enabled</p>
+          </div>
+          <div class="zone">
+            <h4>Riverfront Deck</h4>
+            <div class="meter"><span style="--fill: 67%"></span></div>
+            <p>Healthy flow · promote monthly passes</p>
+          </div>
+          <div class="zone">
+            <h4>Airport Express</h4>
+            <div class="meter"><span style="--fill: 81%"></span></div>
+            <p>Short stay demand · open overflow</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
